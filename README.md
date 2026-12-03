@@ -1,5 +1,6 @@
 Leviathan Robotics
 Acesse [aqui](https://leviathanroboticsbr.github.io/WebSite_Leviathan/)
+
 Site institucional da equipe Leviathan Robotics, desenvolvido com HTML, CSS e JavaScript puro.
 O site apresenta a equipe, seus projetos, conquistas, apoiadores e canais de contato. A interface utiliza um tema visual inspirado no oceano e inclui animações e ajustes para telas menores.
 Estrutura dos arquivos
